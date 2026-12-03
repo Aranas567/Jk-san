@@ -1,0 +1,46 @@
+print("====================================")
+print("    MINI PYTHON AI V7")
+print("    Puro Python lang alam ko")
+print("====================================")
+print("MGA PWEDENG ITANONG:")
+print("1 print  2 input  3 if  4 while  5 for")
+print("6 variable  7 math  8 def  9 error  10 exit")
+print("====================================")
+
+while True:
+    tanong = input("\nPumili ka 1-10: ").lower()
+    if tanong == "1" or tanong == "print":
+        print("\nAI: Ang print() ay para magpakita ng salita.")
+        print("    Example: print('Hello 10T')")
+
+    elif tanong == "2" or tanong == "input":
+        print("\nAI: Ang input() ay para magtanong sa tao.")
+
+    elif tanong == "3" or tanong == "if":
+        print("\nAI: Ang if ay 'KUNG'. Para magdesisyon.")
+
+    elif tanong == "4" or tanong == "while":
+        print("\nAI: Ang while ay 'ULIT ULIT'.")
+
+    elif tanong == "5" or tanong == "for":
+        print("\nAI: Ang for ay 'ISA ISAHIN'.")
+    elif tanong == "6" or tanong == "variable":
+        print("\nAI: Ang = ay 'ITABI MO'.")
+
+    elif tanong == "7" or tanong == "math":
+        print("\nAI: + - * / ay para magcompute.")
+
+    elif tanong == "8" or tanong == "def":
+        print("\nAI: Ang def ay para gumawa ng utos.")
+
+    elif tanong == "9" or tanong == "error":
+        print("\nAI: Pag may pulang error, basahin mo.")
+
+    elif tanong == "10" or tanong == "exit":
+        print("\nAI: Sige pre! Practice ka.")
+        break
+
+    else:
+        print("\nAI: 1-10 lang pre")
+
+print("\nTAPOS NA! 👊")
